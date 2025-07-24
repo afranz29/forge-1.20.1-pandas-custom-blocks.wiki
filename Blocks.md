@@ -3,7 +3,7 @@ Sandy Bricks are a new decorative block perfect for a variety of builds.
 
 <img width="128" height="128" alt="sandy_brick" src="https://github.com/user-attachments/assets/73d54576-ed9d-430d-83b0-203aace36209" />
 
-Crafting: To craft Sandy Bricks, place two Sand Bricks and two Bricks in a checkerboard pattern in a crafting table.
+Crafting: To craft Sandy Bricks, place two [Sand Bricks](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Items#sand-brick) and two Bricks in a checkerboard pattern in a crafting table.
 
 <img width="484" height="260" alt="sandy_brick_recipe" src="https://github.com/user-attachments/assets/37eb3e42-f3a6-44c8-940b-2b11a67c9e30" />
 
