@@ -4,12 +4,17 @@ This mod adds a variety of new blocks to the game, with a primary focus on expan
 
 CurseForge: [https://www.curseforge.com/minecraft/mc-mods/pandas-custom-blocks](https://www.curseforge.com/minecraft/mc-mods/pandas-custom-blocks)
 
-## Features
-- Sandy Bricks & Variants: A new decorative block with several variations for more intricate designs. It includes the base "Sandy Bricks" and two alternate styles called "Mixed Sandy Bricks". You can craft stairs, slabs, and walls for both styles of the mixed sandy bricks.
+## Table of Contents
+**Items**
+- [Sand Brick](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks#mixed-sandy-bricks)
 
-- Sliding Doors: Say goodbye to regular doors and hello to large, impressive sliding doors that move sideways!
-   - Big Birch Sliding Door: A 2x4 multi-block sliding door.
-   - Medium Spruce Sliding Door: A 2x3 multi-block sliding door.
+**Blocks**
+- [Sandy Bricks](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks#sandy-bricks)
+- [Mixed Sandy Bricks](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks#mixed-sandy-bricks)
+
+**Doors**
+- [Big Doors (2x4)](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors#big-doors)
+- [Medium Doors (2x3)](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors#big-doors)
 
 ## Installation
 This is a standard Minecraft Forge mod.
