@@ -1,5 +1,12 @@
-# Pages
-## [Home](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki)
-## [Items](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Items)
-## [Blocks](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks)
-## [Doors](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors)
+# Table of Contents
+### [Home](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki)
+- [Sandy Bricks](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks#sandy-bricks)
+- [Mixed Sandy Bricks](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks#mixed-sandy-bricks)
+### [Items](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Items)
+- [Sand Brick](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks#mixed-sandy-bricks)
+### [Blocks](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Blocks)
+- [Big Doors (2x4)](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors#big-doors)
+- [Medium Doors (2x3)](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors#big-doors)
+### [Doors](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors)
+- [Big Doors (2x4)](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors#big-doors)
+- [Medium Doors (2x3)](https://github.com/afranz29/forge-1.20.1-pandas-custom-blocks/wiki/Doors#big-doors)
